@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-illustration",
+      "description": "Animated illustration of artisan hands creating traditional craft with digital elements overlay",
+      "imageUrl": "https://images.unsplash.com/photo-1761410403735-108d974d9a76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcnRpc2FuJTIwaGFuZHN8ZW58MHx8fHwxNzYyMjAzNTA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artisan hands"
+    },
+    {
+      "id": "testimonial-artisan-1",
+      "description": "Photo of an artisan testimonial",
+      "imageUrl": "https://images.unsplash.com/photo-1521799022345-481a897e45ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcnRpc2FuJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyMjUzNzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artisan portrait"
+    },
+    {
+      "id": "testimonial-artisan-2",
+      "description": "Photo of an artisan testimonial",
+      "imageUrl": "https://images.unsplash.com/photo-1752401984776-edc407a13e1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXJ0aXNhbiUyMHdvbWFufGVufDB8fHx8MTc2MjI1MzcyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artisan woman"
+    },
+    {
+      "id": "testimonial-buyer-1",
+      "description": "Photo of a buyer testimonial",
+      "imageUrl": "https://images.unsplash.com/photo-1556745753-b2904692b3cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXBweSUyMGN1c3RvbWVyfGVufDB8fHx8MTc2MjEzMjQ1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy customer"
+    },
+    {
+      "id": "testimonial-buyer-2",
+      "description": "Photo of a buyer testimonial",
+      "imageUrl": "https://images.unsplash.com/photo-1598625873873-52f9aefd7d9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzYyMTkwMjI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "featured-product-1",
+      "description": "A featured product",
+      "imageUrl": "https://images.unsplash.com/photo-1761516659554-28c69fc0eecd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmF0aWslMjBmYWJyaWN8ZW58MHx8fHwxNzYyMjQ1MDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "batik fabric"
+    },
+    {
+      "id": "featured-product-2",
+      "description": "A featured product",
+      "imageUrl": "https://images.unsplash.com/photo-1680616073274-70569c12271b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b29kZW4lMjBzY3VscHR1cmV8ZW58MHx8fHwxNzYyMjUzNzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wooden sculpture"
+    },
+    {
+      "id": "featured-product-3",
+      "description": "A featured product",
+      "imageUrl": "https://images.unsplash.com/photo-1653914077955-019211b3dddc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjZXJhbWljJTIwcG90fGVufDB8fHx8MTc2MjE3MzMwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ceramic pot"
+    },
+    {
+      "id": "featured-product-4",
+      "description": "A featured product",
+      "imageUrl": "https://images.unsplash.com/photo-1567696154083-9547fd0c8e1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b3ZlbiUyMGJhc2tldHxlbnwwfHx8fDE3NjIyMzE0MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woven basket"
+    },
+    {
+      "id": "featured-product-5",
+      "description": "A featured product",
+      "imageUrl": "https://images.unsplash.com/photo-1611012916032-68e4d87901e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaWx2ZXIlMjBuZWNrbGFjZXxlbnwwfHx8fDE3NjIyMTczOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silver necklace"
+    },
+    {
+      "id": "featured-product-6",
+      "description": "A featured product",
+      "imageUrl": "https://images.unsplash.com/photo-1752168563507-11337af84c78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZW51biUyMGNsb3RofGVufDB8fHx8MTc2MjI1MzcyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tenun cloth"
+    }
+  ]
 }
