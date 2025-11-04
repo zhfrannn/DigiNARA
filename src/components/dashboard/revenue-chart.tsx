@@ -46,9 +46,9 @@ export function RevenueChart() {
                     tickFormatter={(value) => `Rp${value}k`}
                 />
                 <Tooltip content={<ChartTooltipContent />} />
-                <Bar dataKey="physical" fill="var(--color-chart-1)" radius={[4, 4, 0, 0]} name="Produk Fisik" />
-                <Bar dataKey="digital" fill="var(--color-chart-2)" radius={[4, 4, 0, 0]} name="Produk Digital" />
-                <Bar dataKey="licensing" fill="var(--color-chart-3)" radius={[4, 4, 0, 0]} name="Lisensi" />
+                <Bar dataKey="physical" fill="hsl(var(--chart-1))" radius={[4, 4, 0, 0]} name="Produk Fisik" />
+                <Bar dataKey="digital" fill="hsl(var(--chart-2))" radius={[4, 4, 0, 0]} name="Produk Digital" />
+                <Bar dataKey="licensing" fill="hsl(var(--chart-3))" radius={[4, 4, 0, 0]} name="Lisensi" />
             </BarChart>
         </ResponsiveContainer>
       </CardContent>

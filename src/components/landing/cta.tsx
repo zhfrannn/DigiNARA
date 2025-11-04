@@ -3,7 +3,7 @@ import { Check } from "lucide-react";
 
 function BatikPattern() {
   return (
-    <svg width="100%" height="100%" className="absolute inset-0 z-0 opacity-5 text-secondary">
+    <svg width="100%" height="100%" className="absolute inset-0 z-0 opacity-5 text-primary">
       <defs>
         <pattern id="batik" patternUnits="userSpaceOnUse" width="50" height="50">
           <path d="M25 0 V50 M0 25 H50" stroke="currentColor" strokeWidth="1" />
@@ -22,19 +22,19 @@ export function Cta() {
   const buyerBenefits = ["Temukan produk asli terverifikasi", "Dukung pengrajin lokal secara langsung", "Jelajahi kekayaan budaya Indonesia"];
   
   return (
-    <section className="relative py-16 md:py-24 bg-secondary/10 overflow-hidden">
+    <section className="relative py-16 md:py-24 bg-primary/10 overflow-hidden">
       <BatikPattern />
       <div className="container mx-auto px-4 md:px-6 relative z-10">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-extrabold">Siap Bergabung dengan Revolusi Budaya Digital?</h2>
         </div>
         <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div className="bg-background/80 backdrop-blur-sm p-8 rounded-lg shadow-xl border border-primary/20 text-center flex flex-col">
+          <div className="bg-background/80 backdrop-blur-sm p-8 rounded-lg shadow-xl border border-secondary/20 text-center flex flex-col">
             <h3 className="font-headline text-2xl font-bold mb-4">Saya Pengrajin</h3>
             <ul className="space-y-2 text-muted-foreground text-left mb-6 flex-grow">
               {artisanBenefits.map(benefit => (
                 <li key={benefit} className="flex items-start">
-                  <Check className="h-5 w-5 text-primary mr-2 flex-shrink-0" />
+                  <Check className="h-5 w-5 text-secondary mr-2 flex-shrink-0" />
                   <span>{benefit}</span>
                 </li>
               ))}

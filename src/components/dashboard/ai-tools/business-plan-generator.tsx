@@ -76,8 +76,8 @@ export function BusinessPlanGenerator() {
     <AccordionItem value="business-plan-generator" className="bg-card border rounded-lg">
       <AccordionTrigger className="hover:no-underline p-4 text-left">
           <div className="flex items-start md:items-center gap-4">
-              <div className="p-3 bg-primary/10 rounded-lg mt-1 md:mt-0">
-                  <FileText className="w-6 h-6 text-primary" />
+              <div className="p-3 bg-secondary/10 rounded-lg mt-1 md:mt-0">
+                  <FileText className="w-6 h-6 text-secondary" />
               </div>
               <div>
                   <p className="font-headline text-lg font-semibold">AI Business Plan Generator</p>
@@ -187,7 +187,7 @@ export function BusinessPlanGenerator() {
             <div className="h-full">
             {isLoading && (
               <div className="flex flex-col h-full items-center justify-center p-8 border-2 border-dashed rounded-lg space-y-4 text-center">
-                <Loader2 className="w-12 h-12 animate-spin text-primary" />
+                <Loader2 className="w-12 h-12 animate-spin text-secondary" />
                 <p className="font-semibold">AI sedang menyusun business plan...</p>
                 <p className="text-sm text-muted-foreground">Ini akan menjadi dasar yang kuat untuk pengajuan investasi Anda.</p>
               </div>

@@ -8,7 +8,7 @@ export function Hero() {
   const heroIllustration = PlaceHolderImages.find(p => p.id === 'hero-illustration');
 
   return (
-    <section className="relative w-full overflow-hidden bg-gradient-to-br from-background via-amber-100 to-secondary/10">
+    <section className="relative w-full overflow-hidden bg-gradient-to-br from-background via-secondary/10 to-background">
       <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center px-4 md:px-6 py-24 md:py-32">
         <div className="flex flex-col gap-6 relative z-10">
           <h1 className="font-headline text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tighter">

@@ -43,7 +43,7 @@ const pillars = [
 
 export function Pillars() {
   return (
-    <section id="features" className="py-16 md:py-24 bg-secondary/5">
+    <section id="features" className="py-16 md:py-24 bg-primary/5">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-extrabold">Tiga Pilar Utama DigiNARA</h2>
@@ -55,8 +55,8 @@ export function Pillars() {
           {pillars.map((pillar) => (
             <Card key={pillar.title} className="flex flex-col shadow-lg hover:shadow-xl transition-shadow duration-300">
               <CardHeader className="items-center text-center">
-                <div className="p-4 bg-primary/10 rounded-full mb-4">
-                  <pillar.icon className="h-10 w-10 text-primary" />
+                <div className="p-4 bg-secondary/10 rounded-full mb-4">
+                  <pillar.icon className="h-10 w-10 text-secondary" />
                 </div>
                 <CardTitle className="font-headline text-2xl">{pillar.title}</CardTitle>
                 <CardDescription>{pillar.description}</CardDescription>

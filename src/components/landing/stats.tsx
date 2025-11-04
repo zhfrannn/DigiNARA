@@ -14,9 +14,9 @@ export function Stats() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
           {stats.map((stat) => (
-            <Card key={stat.label} className="text-center shadow-lg border-secondary/20">
+            <Card key={stat.label} className="text-center shadow-lg border-primary/20">
               <CardHeader>
-                <CardTitle className="font-headline text-3xl md:text-5xl font-extrabold text-secondary">
+                <CardTitle className="font-headline text-3xl md:text-5xl font-extrabold text-primary">
                   <AnimatedCounter target={stat.value} />
                   {stat.suffix}
                 </CardTitle>
