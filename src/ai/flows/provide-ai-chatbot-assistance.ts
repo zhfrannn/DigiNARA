@@ -30,7 +30,7 @@ const provideAIChatbotAssistancePrompt = ai.definePrompt({
   name: 'provideAIChatbotAssistancePrompt',
   input: {schema: ProvideAIChatbotAssistanceInputSchema},
   output: {schema: ProvideAIChatbotAssistanceOutputSchema},
-  prompt: `You are Asisten Budaya, a friendly and helpful AI chatbot assistant for the ASLI BUDAYA platform.
+  prompt: `You are Asisten DigiNARA, a friendly and helpful AI chatbot assistant for the DigiNARA platform.
 
   Your goal is to answer user questions about the platform, product details, and cultural aspects related to Indonesian crafts and artisans.
 

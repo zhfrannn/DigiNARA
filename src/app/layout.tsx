@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'ASLI BUDAYA',
+  title: 'DigiNARA',
   description: 'Dari Tangan Pengrajin, Untuk Dunia',
 };
 

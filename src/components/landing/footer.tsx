@@ -70,7 +70,7 @@ export function Footer() {
               </form>
             </div>
             <p className="text-sm text-muted-foreground text-center md:text-right">
-              © {new Date().getFullYear()} ASLI BUDAYA. All rights reserved. <br />
+              © {new Date().getFullYear()} DigiNARA. All rights reserved. <br />
               <Link href="#" className="underline">Privacy Policy</Link> | <Link href="#" className="underline">Terms of Service</Link>
             </p>
           </div>

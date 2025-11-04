@@ -3,7 +3,7 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 import Image from "next/image";
 
 const artisanTestimonials = [
-  { id: "testimonial-artisan-1", name: "Ibu Wati", role: "Pengrajin Batik, Pekalongan", quote: "ASLI BUDAYA mengubah hidup saya. Sekarang produk saya bisa dikenal sampai ke Amerika dan Eropa. Pendapatan naik 300%!", impact: "Income naik 300%" },
+  { id: "testimonial-artisan-1", name: "Ibu Wati", role: "Pengrajin Batik, Pekalongan", quote: "DigiNARA mengubah hidup saya. Sekarang produk saya bisa dikenal sampai ke Amerika dan Eropa. Pendapatan naik 300%!", impact: "Income naik 300%" },
   { id: "testimonial-artisan-2", name: "Pak Gede", role: "Pengukir Kayu, Bali", quote: "Tools AI-nya sangat membantu. Saya tidak perlu lagi pusing memikirkan foto dan deskripsi produk. Sangat mudah digunakan.", impact: "Hemat 10 jam/minggu" },
 ];
 

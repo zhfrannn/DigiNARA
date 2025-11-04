@@ -9,7 +9,7 @@ export default function AiToolsPage() {
   return (
     <div className="space-y-8">
       <div>
-        <h1 className="text-3xl font-bold tracking-tight font-headline">Asisten Budaya AI</h1>
+        <h1 className="text-3xl font-bold tracking-tight font-headline">Asisten DigiNARA AI</h1>
         <p className="text-muted-foreground mt-2">
           Manfaatkan kekuatan AI untuk membuat konten, merencanakan bisnis, dan mengembangkan usaha kerajinan Anda.
         </p>
