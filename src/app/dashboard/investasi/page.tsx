@@ -9,7 +9,7 @@ export default function InvestasiPage() {
       </CardHeader>
       <CardContent>
         <p>Fitur micro-investment akan segera hadir. Anda akan dapat membuat kampanye penggalangan dana dan melacak kemajuan investasi di sini.</p>
-      </CardContent>
+      </Content>
     </Card>
   );
 }
